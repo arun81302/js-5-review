@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Reviewst</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+      <style>
+            *{
+                  margin: 0;
+                  padding: 0;
+                  box-sizing: border-box;
+            }
+            .btn{
+                  border: none;
+                  background-color: transparent;
+                  cursor: pointer;
+                  transition: color 0.3s ease;
+            }
+            .btn:hover{
+                  color: aqua;
+            }
+            html,body, .main{
+                  height: 100%;
+                  width: 100%;
+            }
+            .main{
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+            }
+            .inner-container{
+                  width: 600px;
+                  height: 470px;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: space-around;
+            }
+            article{
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0.5px 0.5px 5px  rgba(0, 0, 0, 0.378);
+            border-radius: 5px;
+            }
+            .btn-container{
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+            }
+            .img-container{
+                height: 150px;  
+                width: 150px;
+                margin: 10px auto 10px;
+                border-radius: 50%;
+                box-shadow: 5px -3px aquamarine; 
+            }
+            
+            img{
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  border-radius: 50%;
+            }
+            .rev{
+                  font-size: 40px;
+                  font-family:Geneva, Tahoma, sans-serif;
+                  
+            }
+            .line{
+                  border-bottom: 3px solid aquamarine;
+                  max-width: 55px;
+                  margin: 5px auto;
+            }
+            .author{
+                  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                  font-weight: 100;
+                  font-size: 17px;
+                  letter-spacing: 4px;
+            }
+            .job{
+                  font-size: 12px;
+                  color: aquamarine;
+                  margin: 3px auto 5px;
+            }
+            .info{
+                  max-width: 92%;
+                  color: grey;
+                  line-height: 19px;
+            }
+            .btn-container{
+                  margin-top: 5px;
+            }
+            .btn{
+                  padding: 5px 10px;
+                  padding-bottom: 10px;
+            }
+            .surprise{
+                  padding: 3px 10px 3px;
+                  border-radius: 10px;
+                  border: none;
+                  background-color: rgb(20, 225, 236);
+                  cursor: pointer;
+                  margin-bottom: 15px;
+            }
+      </style>
+</head>
+<body>
+      <div class="main">
+            <div class="inner-container">
+                  <div class="section">
+                        <div class="rev">Our Reviews</div>
+                        <div class="line"></div>
+                  </div>
+                  <article class="art">
+                        <div class="img-container">
+                              <img src="1.webp" alt="reload" id="person-img">
+                        </div>
+                        <h4 class="author">Michael Jones</h4>
+                        <p class="job">WEB DEVELOPER</p>
+                        <p class="info">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis officia hic qui, unde explicabo minus? Fugit optio deserunt odio voluptatibus sunt quibusdam hic ducimus cupiditate, veritatis deleniti numquam non ab unde! Porro maiores fugiat quasi, ullam expedita</p>
+                        <div class="btn-container">
+                              <div class="prev-next">
+                                    <button class="btn left"><i class="fas fa-chevron-left"></i> </button>
+                                    <button class="btn right"><i class="fas fa-chevron-right"></i></button>
+                              </div>
+                                   <button class="surprise">Surprise Me</button>
+                        </div>
+                  </article>
+            </div>
+           
+      </div>
+      <script src="data.js"></script>
+</body>
+</html>
